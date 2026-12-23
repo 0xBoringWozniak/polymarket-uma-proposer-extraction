@@ -1,0 +1,30 @@
+# Large on-chain & trade data caches (reproducible via collect/ scripts)
+data/
+*.parquet
+
+# Private working notes, manuscript sources & journal submission materials (kept local, not tracked)
+docs/
+paper/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# LaTeX build artifacts (keep paper/main.pdf and paper/figures/*.pdf tracked)
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.log
+paper/*.out
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.synctex.gz
+paper/preview_*.png
+
+# OS & secrets
+.DS_Store
+.env
+.env.*
