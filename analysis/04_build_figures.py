@@ -93,7 +93,7 @@ def make_fig1_linkage_graph() -> None:
 
     # Panel 1: GroyperFS (#1 Overall Cluster: 33.1% = 32.2% + 0.9%)
     draw_frame(0.06, 0.78, 4.08, 3.90, "1. GroyperFS (#1 Cluster: 33.1%)")
-    draw_box(0.95, 3.68, 1.56, 0.68, "0x871e...8aee", "Private EOA (fan-in=0)", C_GOLD, "#9A6700", "black")
+    draw_box(0.95, 3.68, 1.56, 0.68, "0x871e...8aee", "Private EOA (0 senders)", C_GOLD, "#9A6700", "black")
     draw_box(3.15, 3.68, 1.66, 0.68, "0xd9aa1a (#1 Addr)", "1.74M (32.2%) | $1.79M", C_NAVY, "#0F172A")
     draw_box(0.95, 1.48, 1.56, 0.68, "GroyperFinance", "Trader 0xfcd0...", C_TEAL, "#004D4D")
     draw_box(3.15, 1.48, 1.66, 0.68, "0x9c1f9b (#18 Addr)", "46.2k (0.9%) | Safe 0x7d0a", C_NAVY, "#0F172A")
@@ -131,7 +131,7 @@ def make_fig1_linkage_graph() -> None:
         mpatches.Patch(facecolor=C_TEAL, edgecolor="#004D4D", label="Polymarket Trading Proxy / Account"),
         mpatches.Patch(facecolor=C_GOLD, edgecolor="#9A6700", label="Private EOA / EIP-7702 Hub"),
         mpl.lines.Line2D([0], [0], color=C_BLUE, lw=1.5, label="Tier 1: Cryptographic CREATE2 / Safe.getOwners()"),
-        mpl.lines.Line2D([0], [0], color=C_CORAL, lw=1.5, label="Tier 2: Private ERC-20 Flow (>= $10k, fan-in <= 15)"),
+        mpl.lines.Line2D([0], [0], color=C_CORAL, lw=1.5, label="Tier 2: Private ERC-20 Flow (>= $10k, <= 15 senders)"),
         mpl.lines.Line2D([0], [0], color=C_PURPLE, lw=1.5, ls="--", label="EIP-7702 pUSD Wrapper Delegation"),
     ]
     ax.legend(handles=handles, loc="lower center", bbox_to_anchor=(0.5, 0.0), ncol=3, frameon=True, facecolor="white", edgecolor="#CBD5E1", fontsize=6.4)
